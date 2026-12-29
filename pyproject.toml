@@ -28,7 +28,7 @@ dependencies = [
   "ibis-framework>=12,<13",
   "numpy>=2,<3",
   "packaging>=21.3,<27",
-  "pyarrow>=22,<27",
+  "pyarrow>=22,<28",
   "sqlglot>=30.11,<31",
 ]
 
@@ -43,7 +43,7 @@ duckdb = [
   "duckdb>=1.5,<3",
 ]
 datafusion = [
-  "datafusion>=55,<56",
+  "datafusion>=55,<57",
 ]
 polars = [
   "polars>=2.1,<3",
@@ -57,7 +57,7 @@ docs = [
 ]
 dev = [
   "build>=1.2,<2",
-  "datafusion>=55,<56",
+  "datafusion>=55,<57",
   "duckdb>=1.5,<3",
   "mypy>=1.15,<3",
   "polars>=2.1,<3",
